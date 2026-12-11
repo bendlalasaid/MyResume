@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Said Bendlala — Resume</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 10mm 12mm;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        color: #111;
+        font-family: "Times New Roman", Times, serif;
+        font-size: 9.5pt;
+        line-height: 1.23;
+      }
+
+      a {
+        color: #111;
+        text-decoration: none;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .name {
+        font-size: 21pt;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.05;
+      }
+
+      .headline {
+        margin-top: 2px;
+        font-size: 10.5pt;
+        font-weight: 700;
+      }
+
+      .contact {
+        margin-top: 3px;
+        color: #333;
+        font-size: 9.1pt;
+      }
+
+      .summary {
+        margin-top: 7px;
+      }
+
+      h2 {
+        margin: 8px 0 3px;
+        padding-bottom: 2px;
+        border-bottom: 0.7px solid #999;
+        font-size: 10.2pt;
+        font-weight: 700;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+      }
+
+      .entry {
+        margin-top: 5px;
+        break-inside: avoid;
+      }
+
+      .entry-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .entry-title {
+        font-weight: 700;
+      }
+
+      .entry-meta {
+        color: #444;
+        font-size: 9.1pt;
+        white-space: nowrap;
+      }
+
+      .entry-sub {
+        margin-top: 1px;
+        color: #444;
+        font-size: 9.1pt;
+      }
+
+      ul {
+        margin: 3px 0 0;
+        padding-left: 14px;
+      }
+
+      li {
+        margin: 1.2px 0;
+      }
+
+      .skills {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .skills li {
+        margin: 1.2px 0;
+      }
+
+      .skill-label {
+        font-weight: 700;
+      }
+
+      .links a {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="name">Said Bendlala</div>
+      <div class="headline">Full-Stack Engineer · AI-Native Development · Open Source</div>
+      <div class="contact">
+        Remote (GMT+1) · <a href="mailto:hello@bendlala.com">hello@bendlala.com</a><br />
+        <span class="links">
+          <a href="https://bendlala.com">bendlala.com</a> ·
+          <a href="https://github.com/bendlalasaid">github.com/bendlalasaid</a> ·
+          <a href="https://x.com/Benzaid_Said_">x.com/Benzaid_Said_</a>
+        </span>
+      </div>
+    </header>
+
+    <p class="summary">
+      Full-stack engineer with 7 years of experience. I build production software, contribute to open source, and use AI
+      coding agents every day. I test models on real engineering tasks, not just benchmarks. Nine months writing coding
+      evals for frontier AI labs; three merged PRs in Turso's Rust SQLite engine and four in InsForge.
+    </p>
+
+    <section>
+      <h2>AI Workflow &amp; Model Opinions</h2>
+      <ul>
+        <li>
+          <strong>Daily workflow:</strong> OpenCode is my main coding agent for exploration, debugging, implementation,
+          refactoring, and tests. I also use Codex, DeepSeek, GLM, and local models.
+        </li>
+        <li>
+          <strong>Tool choice:</strong> I prefer OpenCode over Codex because I can switch models and providers inside one
+          workflow, instead of being tied to one ecosystem.
+        </li>
+        <li>
+          <strong>Model choice:</strong> DeepSeek and GLM are close on coding quality; GLM has been better for some
+          security-focused work. I choose by task, not by leaderboard.
+        </li>
+        <li>
+          <strong>How I test:</strong> I compare models on real repo tasks: reasoning, code quality, accuracy, consistency,
+          speed, and cost. I trust real failures more than benchmarks.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Local AI &amp; Inference Experimentation</h2>
+      <ul>
+        <li>Run local language models on an NVIDIA RTX 5090.</li>
+        <li>
+          Use Magnitude, an open-source inference engine, to run larger open-weight models through expert streaming and
+          RAM/SSD offloading.
+        </li>
+        <li>Integrate local models into OpenCode for AI-assisted development and everyday workflows.</li>
+        <li>
+          Test DeepSeek, GLM, Inkling, Qwen, and other open-weight models across reasoning quality, coding performance,
+          generation speed, memory usage, and hardware limits.
+        </li>
+        <li>
+          Use local models for everyday development, research, search, and routine tasks; reserve hosted models for harder
+          work. This cut paid API usage and saved hundreds of dollars.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Habitat Inc. — Software Engineering Task Author</div>
+          <div class="entry-meta">Nov 2025 – Jul 2026</div>
+        </div>
+        <div class="entry-sub">Python · TypeScript · Go · Rust · C++</div>
+        <ul>
+          <li>
+            Wrote coding tasks from merged PRs across 8+ codebases: rust-analyzer, TiDB, Vitess, Consul, Airflow, OPA,
+            JerryScript, Duktape. Each had a spec, golden patch, and hidden tests that pass on the fix and fail on wrong
+            code.
+          </li>
+          <li>
+            Ran frontier models on the tasks, read failures, and tuned scope and hints to 0–50% pass rates. Mapped
+            assertions to requirements for QA.
+          </li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Turso — Open Source Contributor</div>
+          <div class="entry-meta">2026</div>
+        </div>
+        <div class="entry-sub">Rust · SQLite</div>
+        <ul>
+          <li>
+            Three merged PRs in the Rust SQLite engine: fixed WAL savepoint rollback corruption after a cache spill
+            (#6583); added simulator checks after a REOPEN_DATABASE fault (#6559); matched SQLite on date/time whitespace
+            and extreme substr() values (#6662). 7th in the Turso Challenge, $200 bounty.
+          </li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <div class="entry-title">InsForge — Open Source Contributor</div>
+          <div class="entry-meta">Mar 2026</div>
+        </div>
+        <div class="entry-sub">TypeScript · Kotlin · React</div>
+        <ul>
+          <li>
+            Four merged PRs across the dashboard and Kotlin SDK: edge function upload/download/edit/delete (#948);
+            configurable API rate limits end-to-end (#984); secret reveal/copy controls (#871); fixed realtime connection
+            races and stale listeners in the Kotlin SDK (#8). 3rd of 40+ on the PR Hackathon leaderboard.
+          </li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Verent Protocol — Founder</div>
+          <div class="entry-meta">2022 – 2025</div>
+        </div>
+        <div class="entry-sub">React · Next.js · Node.js · FastAPI · PostgreSQL · Anchor</div>
+        <ul>
+          <li>
+            Built a peer-to-peer hardware rental platform on Solana: React/Next.js frontend, Node/FastAPI services,
+            PostgreSQL, and Anchor programs. Owned architecture, frontend, backend, and on-chain code, with a focus on
+            account safety and upgrade paths.
+          </li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Freelance Software Engineer</div>
+          <div class="entry-meta">2019 – 2022</div>
+        </div>
+        <div class="entry-sub">React · Node.js · PostgreSQL</div>
+        <ul>
+          <li>
+            Built production web apps for e-commerce, SaaS, and fintech clients in React, Node.js, and PostgreSQL. Also
+            built Dune dashboards for DePIN and Solana metrics: 28,400+ queries run, 12 dashboards shipped.
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li><span class="skill-label">Languages:</span> Rust, TypeScript, JavaScript, Python, Go (reading), C++ (reading).</li>
+        <li>
+          <span class="skill-label">AI &amp; Tools:</span> OpenCode, Codex, Magnitude, DeepSeek, GLM, Inkling, Qwen, local
+          LLMs, AI coding agents, prompt and eval workflows.
+        </li>
+        <li><span class="skill-label">Backend &amp; Data:</span> Node.js, FastAPI, PostgreSQL, SQLite, Supabase, Docker, AWS.</li>
+        <li><span class="skill-label">Frontend &amp; Blockchain:</span> React, Next.js, Tailwind CSS, Solana, Anchor.</li>
+        <li>
+          <span class="skill-label">Testing &amp; Evaluation:</span> automated tests, hidden tests, pass-rate calibration,
+          model evaluation, failure analysis.
+        </li>
+      </ul>
+    </section>
+  </body>
+</html>

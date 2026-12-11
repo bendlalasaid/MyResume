@@ -1,0 +1,214 @@
+:root {
+  color-scheme: light;
+  --ink: #111111;
+  --muted: #666666;
+  --link: #3913b8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #ffffff;
+}
+
+body {
+  margin: 0;
+}
+
+.classic-shell {
+  min-height: 100vh;
+  background: #ffffff;
+  color: var(--ink);
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.classic-shell ::selection {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.classic-shell .page {
+  width: min(660px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: clamp(56px, 12vh, 112px) 0 80px;
+}
+
+.classic-shell a {
+  color: var(--link);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.classic-shell a:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.classic-shell a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.classic-shell h1,
+.classic-shell h2,
+.classic-shell h3,
+.classic-shell p,
+.classic-shell ul {
+  margin-top: 0;
+}
+
+.classic-shell h1 {
+  margin-bottom: 2px;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+.classic-shell header p {
+  margin-bottom: 0;
+}
+
+.classic-shell .summary {
+  margin-top: 18px;
+}
+
+.classic-shell h2 {
+  margin: 40px 0 14px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.classic-shell h3 {
+  margin: 0 0 2px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.classic-shell .period,
+.classic-shell .note {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.classic-shell .entry {
+  margin-bottom: 28px;
+}
+
+.classic-shell .entry:last-child {
+  margin-bottom: 0;
+}
+
+.classic-shell .entry p {
+  margin-bottom: 8px;
+}
+
+.classic-shell .entry p:last-child {
+  margin-bottom: 0;
+}
+
+.classic-shell .links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.classic-shell .links li {
+  margin-bottom: 4px;
+  padding-left: 18px;
+  text-indent: -18px;
+}
+
+.classic-shell .links li::before {
+  content: "•";
+  display: inline-block;
+  width: 18px;
+  text-indent: 0;
+}
+
+.classic-shell .note {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.classic-shell code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9em;
+}
+
+.classic-shell footer {
+  margin-top: 48px;
+}
+
+.classic-shell footer p {
+  margin-bottom: 4px;
+}
+
+.classic-shell footer p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 520px) {
+  .classic-shell {
+    font-size: 17px;
+  }
+
+  .classic-shell .page {
+    width: calc(100% - 36px);
+    padding-top: 48px;
+  }
+
+  .classic-shell h1 {
+    font-size: 30px;
+  }
+}
+
+@page {
+  margin: 14mm;
+}
+
+@media print {
+  .classic-shell {
+    font-size: 10pt;
+    line-height: 1.32;
+  }
+
+  .classic-shell .page {
+    width: 100%;
+    padding: 0;
+  }
+
+  .classic-shell a {
+    color: inherit;
+  }
+
+  .classic-shell h1 {
+    font-size: 20pt;
+  }
+
+  .classic-shell h2 {
+    margin: 18px 0 8px;
+  }
+
+  .classic-shell .entry {
+    margin-bottom: 12px;
+  }
+
+  .classic-shell .links li {
+    margin-bottom: 2px;
+  }
+
+  .classic-shell footer {
+    margin-top: 22px;
+  }
+
+  .classic-shell .pdf-line {
+    display: none;
+  }
+}
